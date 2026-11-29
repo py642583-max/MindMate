@@ -1,0 +1,5 @@
+ven/
+__pycache__/
+*.pyc
+mindmate.db
+.streamlit/secrets.toml
